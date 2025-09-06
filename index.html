@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BookFair - Your Online Book Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <h1 class="logo">📚 BookFair</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart <span id="nav-cart-count" class="badge">0</span></a>
+        <a href="wishlist.html">Wishlist <span id="nav-wishlist-count" class="badge">0</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Find Your Next Favorite Book</h2>
+        <p>Browse our curated collection of titles across all genres. Your next adventure awaits!</p>
+        <a class="btn" href="books.html">Shop Now</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="suggested-books" class="book-section hidden">
+      <h2>Suggested For You</h2>
+      <div id="suggested-books-grid" class="grid"></div>
+    </section>
+
+    <section id="latest-books" class="book-section">
+      <h2>Latest Books</h2>
+      <div id="latest-books-grid" class="grid"></div>
+    </section>
+
+    <section id="bestsellers" class="book-section">
+      <h2>Bestsellers</h2>
+      <div id="bestsellers-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 BookFair • Made with ❤️ • 
+    </div>
+  </footer>
+
+  <div id="book-preview-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Wishlist • BookFair</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <h1 class="logo">❤️ Your Wishlist</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart <span id="nav-cart-count" class="badge">0</span></a>
+        <a href="wishlist.html">Wishlist <span id="nav-wishlist-count" class="badge">0</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="wishlist-container">
+      <h2>My Wishlist</h2>
+      <div id="wishlist-grid" class="grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+       <p>&copy; 2025 BookFair • </p>
+    </div>
+  </footer>
+
+  <div id="book-preview-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

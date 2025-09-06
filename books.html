@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Books • Online Book Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <h1 class="logo">📚 Our Books</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart <span id="nav-cart-count" class="badge">0</span></a>
+        <a href="wishlist.html">Wishlist <span id="nav-wishlist-count" class="badge">0</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+        <!-- Search and Filter Toggle Button -->
+        <div class="toolbar">
+            <input id="searchInput" type="text" placeholder="Search by title or author..." />
+            <button id="filterToggle" class="btn">Filter</button>
+            
+            <!-- Filter Panel: Hidden by default, toggled with JS -->
+            <div id="filterPanel" class="filter-panel">
+                <div class="filter-group">
+                    <label for="categoryFilter">Category</label>
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <!-- Options will be populated by JS -->
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="sortSelect">Sort By</label>
+                    <select id="sortSelect">
+                        <option value="">Default</option>
+                        <option value="price-asc">Price: Low → High</option>
+                        <option value="price-desc">Price: High → Low</option>
+                        <option value="title-asc">Alphabetical: A → Z</option>
+                        <option value="title-desc">Alphabetical: Z → A</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label>Price Range (₹)</label>
+                    <div class="price-inputs">
+                        <input type="number" id="minPrice" placeholder="Min" min="0">
+                        <span>-</span>
+                        <input type="number" id="maxPrice" placeholder="Max" min="0">
+                    </div>
+                </div>
+                
+                <button id="clearFilters" class="btn-secondary">Clear Filters</button>
+            </div>
+        </div>
+
+        <div id="books-grid" class="grid" style="margin-top: 2rem;">
+            <!-- Book cards will be inserted here by JS -->
+        </div>
+    </main>
+
+  <footer class="site-footer">
+    <div class="container">
+       <p>&copy; 2025 BookFair • Made with ❤️ • 
+    </div>
+  </footer>
+
+  <div id="book-preview-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

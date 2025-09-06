@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • BookFair</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <h1 class="logo">📞 Contact Us</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="cart.html">Cart <span id="nav-cart-count" class="badge">0</span></a>
+        <a href="wishlist.html">Wishlist <span id="nav-wishlist-count" class="badge">0</span></a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content-section">
+    <h2>Get in Touch</h2>
+    <div class="contact-form">
+    <form id="contactForm" class="contact-form" name="contact-form">
+      <input type="text" id="Name" name="Name" placeholder="Your Name"  required />
+      <input type="email" id="Email" name="Email" placeholder="Your Email" required />
+      <textarea id="Message" name="Message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="formStatus" class="status"></p>
+    </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+       <p>&copy; 2025 BookFair • Made with ❤️ • 
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbwLcl2qxiPbDI0pPNWomFIHzLPbZHdGd9rfuNWS6z7Ten_vNnyRtpbrBSguEvmjxYlE/exec'
+  const form = document.forms['contact-form']
+const msg=document.getElementById("msg");
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML="Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML=""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+</body>
+</html>

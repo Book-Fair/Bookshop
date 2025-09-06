@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel • BookFair</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+          <h1 class="logo">⚙️ Admin Panel</h1>
+          <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+          </nav>
+        </div>
+      </header>
+    
+      <main class="container">
+        <div class="admin-section">
+            <h2>Add New Book</h2>
+            <form id="addBookForm" class="admin-form">
+                <input type="text" id="title" placeholder="Book Title" required>
+                <input type="text" id="author" placeholder="Author" required>
+                <input type="number" id="price" placeholder="Price" step="0.01" required>
+                <input type="text" id="category" placeholder="Category" required>
+                <input type="text" id="img" placeholder="Image URL" required>
+                <textarea id="description" placeholder="Description" required></textarea>
+                <div>
+                    <input type="checkbox" id="bestseller"> <label for="bestseller">Bestseller</label>
+                    <input type="checkbox" id="latest"> <label for="latest">Latest</label>
+                </div>
+                <button type="submit" class="btn">Add Book</button>
+            </form>
+        </div>
+
+        <div class="admin-section">
+            <h2>Manage Books</h2>
+            <div class="table-container">
+                <table id="adminBookTable">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Price</th>
+                            <th>Category</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        </tbody>
+                </table>
+            </div>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container">
+           <p>&copy; 2025 BookFair • Made with ❤️</p>
+        </div>
+      </footer>
+    
+      <script src="script.js"></script>
+</body>
+</html>
